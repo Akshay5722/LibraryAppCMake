@@ -1,0 +1,5 @@
+C:/Users/Shree/Documents/Coding/AutodeskAssignments/CMakeNew/LibraryApp/build/CMakeFiles/LibraryApp.dir
+C:/Users/Shree/Documents/Coding/AutodeskAssignments/CMakeNew/LibraryApp/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Shree/Documents/Coding/AutodeskAssignments/CMakeNew/LibraryApp/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/Shree/Documents/Coding/AutodeskAssignments/CMakeNew/LibraryApp/build/LibraryStaticLib/CMakeFiles/LibraryStaticLib.dir
+C:/Users/Shree/Documents/Coding/AutodeskAssignments/CMakeNew/LibraryApp/build/LibraryDynamicLib/CMakeFiles/LibraryDynamicLib.dir
